@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Ajay Anbhule 👋
 
-<!--
-**anbhuleajay8-dev/anbhuleajay8-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Fresher B.E. graduate in Electronics & Telecommunication from Savitribai Phule Pune University (2022–2026), CGPA 7.06.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineer / Technical Support roles
+- Java, SQL, C, HTML, CSS, MySQL, JDBC
+- Core Java: OOP, Collections, Exception Handling, Multithreading, File Handling
+- Tools: Git, GitHub, Eclipse, IntelliJ IDEA, VS Code
+
+## My Projects
+
+- **Food Delivery Management System** — Java, JDBC, MySQL
+- **Online Banking System** — Java, JDBC, MySQL
+- **local-service-home-aggregator** — Web platform connecting customers with local home service providers
+- **Local-service-provider** — Java application for managing local service providers
+
+## Contact
+
+- Email: ajayanbhule8@gmail.com
+- Location: Pune, Maharashtra, India
